@@ -6,13 +6,13 @@ public class main {
 
 
         System.out.println(" harga : " + p.getHarga());
-        System.out.println(" stok : " + p.getStok());
-        System.out.println(" nama : " + p.getNama());
+        System.out.println(" stok  : " + p.getStok());
+        System.out.println(" nama  : " + p.getNama());
         
         p.setHarga(10000);
         System.out.println("harga setelah diubah : " + p.getHarga());
 
         p.setStok(150);
-        System.out.println("stok setelah diubah : " + p.getStok());
+        System.out.println("stok setelah diubah  : " + p.getStok());
     }
 }
