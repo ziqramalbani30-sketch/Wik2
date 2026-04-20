@@ -1,18 +1,16 @@
 import base.produk;
+import base.elektronik;
+import base.makanan;
 
 public class main {
     public static void main(String[] args) {
-        produk p = new produk ("Indomie Goreng",3500,100);
+        elektronik e = new elektronik ("mesin cuci", 1000000.0, 1, 1);
+        e.setGaransi(12);
+        e.tampilData();
 
-
-        System.out.println(" harga : " + p.getHarga());
-        System.out.println(" stok  : " + p.getStok());
-        System.out.println(" nama  : " + p.getNama());
-        
-        p.setHarga(10000);
-        System.out.println("harga setelah diubah : " + p.getHarga());
-
-        p.setStok(150);
-        System.out.println("stok setelah diubah  : " + p.getStok());
+        makanan m = new makanan ("Chicken",12000.0, 1945, 2070);
+        m.setExpired(3000);
+        m.tampilData();
     }
+    
 }
