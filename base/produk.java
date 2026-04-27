@@ -34,12 +34,28 @@ public class produk {
         this.stok = stok;
     }
 
+    public double hitungTotalHarga (int jumlah) {
+        return harga * jumlah ;
+    }
+
     public void kuranginStok(int jumlah){
         if (jumlah > stok) {
             System.out.println("Stok tidak cukup!");
         }else {
             stok = stok - jumlah;
         }
+    }
+
+    public void beli(int jumlahBeli) {
+        if (jumlahBeli <= 0) {
+            System.out.println("Harus Beli Woy!");
+        }
+        if (jumlahBeli > stok) {
+            System.out.println("stok" + nama + "tidak cukup! tersisa :" + stok);
+            return;
+        }
+        stok -= jumlahBeli;
+
     }
 
     public void tampilkanInfo(){
